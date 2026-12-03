@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Hộ Dân",
+  "description": "Hệ thống Quản lý Hộ dân và Nhân khẩu kết nối đồng bộ Google Sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

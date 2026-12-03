@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quản Lý Hộ Dân</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_reload">Tải lại</string>
+    <string name="action_wide_view">Bảng rộng</string>
+    <string name="action_mobile_view">Di động</string>
+    <string name="action_open_file">Mở tệp</string>
+    <string name="action_share_file">Chia sẻ</string>
+    <string name="offline_banner">Không có kết nối Internet. Đang dùng dữ liệu bộ nhớ đệm cục bộ.</string>
+    <string name="retry">Thử lại</string>
+</resources>

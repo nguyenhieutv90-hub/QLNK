@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle shadow -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M55,26 L40,37 L40,30 L34,30 L34,41.5 L25,48 L30,48 L30,62 C30,75 41,83.5 55,87 C69,83.5 80,75 80,62 L80,48 L85,48 Z" />
+    <!-- Outer golden house-shield silhouette -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,24 L39,35 L39,28 L33,28 L33,39.5 L24,46 L29,46 L29,60 C29,73 40,81.5 54,85 C68,81.5 79,73 79,60 L79,46 L84,46 Z" />
+    <!-- Inner deep navy shield cavity -->
+    <path
+        android:fillColor="#172554"
+        android:pathData="M54,31.5 L34,46 L34,60 C34,70 42.5,77 54,80 C65.5,77 74,70 74,60 L74,46 Z" />
+    <!-- Two stylized family figures inside -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M47,45 A4.5,4.5 0 1,0 47,54 A4.5,4.5 0 1,0 47,45 Z M39.5,71.5 L39.5,62.5 C39.5,58 42.8,55.5 47,55.5 C51.2,55.5 54.5,58 54.5,62.5 L54.5,71.5 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M61,49.5 A3.8,3.8 0 1,0 61,57.1 A3.8,3.8 0 1,0 61,49.5 Z M55.5,71.5 L55.5,64.5 C55.5,60.8 57.8,58.8 61,58.8 C64.2,58.8 66.5,60.8 66.5,64.5 L66.5,71.5 Z" />
+</vector>
